@@ -1,0 +1,16 @@
+# Node
+node_modules
+dist
+build
+
+# Angular
+/.angular/cache
+/.angular
+/.vs
+
+# NestJS
+/.env
+
+# Sistema
+.DS_Store
+Thumbs.db
